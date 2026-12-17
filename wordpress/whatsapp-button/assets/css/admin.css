@@ -1,0 +1,32 @@
+.whatsapp-button-admin .whatsapp-button-preview {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #f0f0f1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: #1d2327;
+}
+
+.whatsapp-button-admin .whatsapp-button-preview.is-empty {
+  color: #646970;
+  font-style: italic;
+}
+
+.whatsapp-button-admin .form-table td .description {
+  max-width: 42rem;
+}
+
+.whatsapp-button-admin .whatsapp-button-help {
+  margin: 1em 0 0;
+  padding: 12px 14px;
+  border-left: 4px solid #25d366;
+  background: #f6f7f7;
+}
+
+.whatsapp-button-admin .whatsapp-button-color-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

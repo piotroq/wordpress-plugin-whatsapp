@@ -1,0 +1,116 @@
+# Polish translation for WhatsApp Button
+# Copyright (C) 2026 PB MEDIA Studio
+# This file is distributed under the same license as the WhatsApp Button plugin (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: WhatsApp Button 1.1.0\n"
+"Report-Msgid-Bugs-To: https://pbmediaonline.pl\n"
+"POT-Creation-Date: 2026-03-17 21:30+0100\n"
+"PO-Revision-Date: 2026-03-17 21:30+0100\n"
+"Last-Translator: PB MEDIA Studio <biuro@pbmediaonline.pl>\n"
+"Language-Team: Polish\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: whatsapp-button\n"
+
+msgid "WhatsApp Button"
+msgstr "Przycisk WhatsApp"
+
+msgid "Settings"
+msgstr "Ustawienia"
+
+msgid "Button configuration"
+msgstr "Konfiguracja przycisku"
+
+msgid "Appearance & position"
+msgstr "Wygląd i pozycja"
+
+msgid "Visibility"
+msgstr "Widoczność"
+
+msgid "Configure the floating WhatsApp button shown on the front end."
+msgstr "Skonfiguruj pływający przycisk WhatsApp wyświetlany na froncie."
+
+msgid "Tune size, colors, and distance from the bottom-right corner. If the button overlaps the theme “scroll to top” control, raise the bottom offset (for example 80–100)."
+msgstr "Dopasuj rozmiar, kolory i odległość od prawego dolnego rogu. Jeśli przycisk nachodzi na „scroll to top” motywu, zwiększ offset od dołu (np. 80–100)."
+
+msgid "Optionally hide the button on selected pages."
+msgstr "Opcjonalnie ukryj przycisk na wybranych stronach."
+
+msgid "Plugin status"
+msgstr "Status wtyczki"
+
+msgid "Enable the WhatsApp button on the front end"
+msgstr "Włącz przycisk WhatsApp na froncie"
+
+msgid "Phone number"
+msgstr "Numer telefonu"
+
+msgid "Digits only with country code, no plus sign (e.g. 48123456789)."
+msgstr "Tylko cyfry z kierunkowym kraju, bez plusa (np. 48123456789)."
+
+msgid "Enter a number to see a preview"
+msgstr "Wpisz numer, aby zobaczyć podgląd"
+
+msgid "Default message"
+msgstr "Domyślna wiadomość"
+
+msgid "Pre-filled message that appears in the WhatsApp app."
+msgstr "Treść wiadomości, która automatycznie wpisze się w aplikacji WhatsApp."
+
+msgid "Button size (px)"
+msgstr "Rozmiar przycisku (px)"
+
+msgid "Button size mobile (px)"
+msgstr "Rozmiar przycisku na mobile (px)"
+
+msgid "Button color"
+msgstr "Kolor przycisku"
+
+msgid "Icon color"
+msgstr "Kolor ikony"
+
+msgid "Bottom offset (px)"
+msgstr "Offset od dołu (px)"
+
+msgid "Right offset (px)"
+msgstr "Offset od prawej (px)"
+
+msgid "Bottom offset mobile (px)"
+msgstr "Offset od dołu na mobile (px)"
+
+msgid "Right offset mobile (px)"
+msgstr "Offset od prawej na mobile (px)"
+
+msgid "Default 24 places the button near the corner. Increase if it collides with another floating control."
+msgstr "Domyślnie 24 ustawia przycisk blisko rogu. Zwiększ wartość, jeśli koliduje z innym pływającym elementem."
+
+msgid "Z-index"
+msgstr "Z-index"
+
+msgid "Exclude page IDs"
+msgstr "Wykluczone ID stron"
+
+msgid "Comma-separated WordPress page/post IDs where the button should stay hidden."
+msgstr "ID stron/wpisów WordPress rozdzielone przecinkami, na których przycisk ma być ukryty."
+
+msgid "Save settings"
+msgstr "Zapisz ustawienia"
+
+msgid "Tip"
+msgstr "Wskazówka"
+
+msgid "The dark square with an up arrow next to the button usually comes from the theme “scroll to top” control — it is not part of this plugin. Lower the WhatsApp button (small Bottom offset) or raise Bottom offset so the two controls no longer overlap."
+msgstr "Ciemny kwadrat ze strzałką w górę przy przycisku zwykle pochodzi z motywu („scroll to top”) — nie należy do tej wtyczki. Obniż przycisk WhatsApp (mały offset od dołu) albo podnieś offset, żeby oba elementy się nie nakładały."
+
+msgid "Phone number is required when the button is enabled. The button will stay hidden until a number is saved."
+msgstr "Numer telefonu jest wymagany, gdy przycisk jest włączony. Przycisk pozostanie ukryty, dopóki nie zapiszesz numeru."
+
+msgid "The phone number looks too short. Use the full international number without “+”."
+msgstr "Numer telefonu wygląda na zbyt krótki. Użyj pełnego numeru międzynarodowego bez „+”."
+
+msgid "Contact us on WhatsApp"
+msgstr "Skontaktuj się z nami przez WhatsApp"

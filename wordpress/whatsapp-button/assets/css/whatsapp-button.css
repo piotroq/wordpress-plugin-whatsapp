@@ -1,0 +1,75 @@
+.wp-whatsapp-button {
+  --wa-bottom: 24px;
+  --wa-right: 20px;
+  --wa-size: 60px;
+  --wa-bg: #25d366;
+  --wa-color: #ffffff;
+  --wa-z: 99999;
+  --wa-bottom-mobile: 20px;
+  --wa-right-mobile: 16px;
+  --wa-size-mobile: 56px;
+
+  position: fixed;
+  bottom: var(--wa-bottom);
+  right: var(--wa-right);
+  width: var(--wa-size);
+  height: var(--wa-size);
+  background-color: var(--wa-bg);
+  color: var(--wa-color);
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  line-height: 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+  z-index: var(--wa-z);
+  text-decoration: none;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.wp-whatsapp-button svg {
+  display: block;
+  width: 58%;
+  height: 58%;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.wp-whatsapp-button:hover,
+.wp-whatsapp-button:focus {
+  background-color: color-mix(in srgb, var(--wa-bg) 88%, #000 12%);
+  box-shadow: 0 6px 22px rgba(37, 211, 102, 0.45);
+  transform: translateY(-3px);
+  color: var(--wa-color);
+  text-decoration: none;
+}
+
+.wp-whatsapp-button:hover svg,
+.wp-whatsapp-button:focus svg {
+  transform: scale(1.06);
+}
+
+.wp-whatsapp-button:focus-visible {
+  outline: 3px solid #128c7e;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .wp-whatsapp-button {
+    bottom: var(--wa-bottom-mobile);
+    right: var(--wa-right-mobile);
+    width: var(--wa-size-mobile);
+    height: var(--wa-size-mobile);
+  }
+}
+
+/* Fallback when color-mix is unavailable */
+@supports not (background-color: color-mix(in srgb, #25d366 88%, #000 12%)) {
+  .wp-whatsapp-button:hover,
+  .wp-whatsapp-button:focus {
+    filter: brightness(0.92);
+  }
+}
